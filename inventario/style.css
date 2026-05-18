@@ -1,0 +1,110 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #121212;
+    color: #e0e0e0;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    background-color: #1e1e1e;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    width: 100%;
+    max-width: 800px;
+}
+
+h2 {
+    color: #009688;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.formulario, .filtros {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr auto;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.filtros {
+    grid-template-columns: 2fr 1fr 1fr;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #333;
+    border-radius: 5px;
+    background-color: #2c2c2c;
+    color: #fff;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #009688;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #00796b;
+}
+
+.btn-alerta {
+    background-color: #d63031;
+}
+.btn-alerta:hover {
+    background-color: #b33939;
+}
+
+.btn-stock {
+    padding: 5px 10px;
+    margin: 0 2px;
+    font-size: 0.9em;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #333;
+}
+
+th {
+    background-color: #2c2c2c;
+    color: #009688;
+}
+
+.resumen {
+    background-color: #2c2c2c;
+    padding: 15px;
+    border-radius: 5px;
+    border-left: 5px solid #009688;
+}
+
+.resumen p {
+    margin: 5px 0;
+    font-size: 1.1em;
+}
+
+.resumen span {
+    font-weight: bold;
+    color: #009688;
+}
+
+/* Color para destacar productos con bajo stock */
+.fila-alerta {
+    color: #ff7675;
+}
